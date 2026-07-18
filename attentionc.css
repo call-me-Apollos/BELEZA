@@ -1,0 +1,33 @@
+
+body{
+     background-color:black;
+     color: #FFC0CB;
+     font-style: Cooper Black;
+     font-weight: 19mm;
+     
+     
+     
+     }
+#botm {
+    padding-left:500px;
+    font-size: 25px;
+    border: solid;
+    border-color: #240C0D;
+    color: #778F1E;
+    padding-left:500px;
+    padding-right:500px;
+
+
+}
+#bot{
+    color: #778F1E;
+    padding-left: 60px;
+    background-color: black;
+    border: solid;
+    border-color: black;
+    list-style: none;
+    }
+ li{    padding-top: 10px;
+        background-color: black ;
+        
+  }

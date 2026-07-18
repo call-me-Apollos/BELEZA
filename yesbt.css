@@ -1,0 +1,70 @@
+html {
+  font: message-box;
+  font-size: 100%;
+  background-color: hsl(0,0%,95%);
+  color: #000;
+  height: 100%;
+}
+
+marquee {
+ background-color: transparent ;
+ color: #CB8810;
+ cursor:;
+ border:none ;
+ font-size: 19px;
+  margin-top: 8px;
+ margin-left: 6px;
+ margin-right: 6px;
+ padding-bottom:5px;
+ border-style: ;
+  border-radius: 8px;
+
+ }
+ 
+ #woww{
+  float:middle;
+  border:solid;
+  border-radius:30%;
+  padding:70px;
+  background-color:transparent;
+  border-style:none;
+  box-shadow:0 0 50px blue;
+}
+  #woww:hover{
+           box-shadow:0 0 50px red;
+             color:red;     
+   }
+
+.wow{
+  padding:100px  550px 1px 500px;
+  }
+
+#botm {
+    padding-top:650px;
+    font-size: 30px;
+    border: ;
+    border-color: #240C0D;
+    color: #778F1E;
+    padding-left:600px;
+    padding-bottom:10px;
+}
+
+span{
+        font-size: 20px;
+        background-color:;
+        border:;
+        border-radius:10px;
+        border-color: #661616;
+        padding-top: 10px;
+        padding-right: 20px;
+        padding-left: 10px;
+        padding-bottom: 10px;
+        display: altenative;  
+}
+
+span:hover{box-shadow: 0 0 22px red, 0 0 4400px #ec489933;}
+
+a{
+text-decoration:none;
+color:#FFA500;
+}

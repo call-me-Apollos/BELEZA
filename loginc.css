@@ -1,0 +1,133 @@
+
+body{
+      background-color:black ;
+      color: #FFC0CB;
+      font-style: Elephant	;
+      font-weight: 19mm;
+ background-image:url(“flower.gif”);
+background-repeat:no-repeat;
+background-position:left top;
+background-attachment:fixed;
+}
+
+marquee {
+       background-color: black ;
+ color: #CB8810;
+ cursor:;
+ border: none ;
+ font-size: 19px;
+  margin-top: 8px;
+ margin-left: 6px;
+ margin-right: 6px;
+ padding-bottom: 5px;
+ border-style: ;
+  border-radius: 8px;
+      
+}
+
+ li{    padding-top: 30px;
+        background-color:  ;
+        font-size: 25px;
+  }
+  
+a {
+       font-size: 22px;
+       padding-left:20px;
+       color:#FFA500;
+       text-decoration:none; 
+  }
+  
+#alterlogin {
+       margin-right:50px;
+        margin-left:100px;
+        font-size: 20px;
+        float:right ;
+        padding-right: 200px;
+        cursor: click;
+        border-radius: 20px;
+        color: white;
+        
+        
+          
+}
+
+#alterlogin:hover{
+       box-shadow: 0 0 22px blue;
+       
+
+}
+
+input{
+      background-color: transparent;
+        border-radius: 5px;
+        font-size: 15px;
+        color: white;
+        height:40px;
+        width:250px;  
+        box-shadow: none;
+        
+}
+
+input:hover{box-shadow:0 0 22px blue;}
+
+input:hover{
+        transform:(1.5);
+        transition: 2s;
+}
+
+span{
+     
+        border: ;
+        border-radius: 8px;
+        font-size: 20px;
+        background-color: ;
+        padding-right:px;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        cursor: pointer;
+}
+
+span:hover{box-shadow: 0 0 22px #1A1AE0, 0 0 4400px #ec489933;}
+p{
+        border-radius: 9px;
+        font-size: 22px;      
+}
+
+button{ 
+        border: solid ;
+        border-radius: 8px;
+        padding-left: 50px;
+        padding-right: 50px;
+        font-size: 20px;
+        background-color: #FFA500;
+        cursor: pointer;
+       }
+
+ul{
+       font-size: 20px; 
+}
+
+#botm {
+    padding-top:650px;
+    font-size: 30px;
+    border: ;
+    border-color: #240C0D;
+    color: #778F1E;
+    padding-left:600px;
+    padding-bottom:10px;
+
+
+}
+
+img{float: left;
+box-shadow: 0 0 22px white;
+display: flex;
+padding-top:px;
+}
+
+.submit{
+        background-color: #0F0A0A;
+        padding-left:10px;
+          }

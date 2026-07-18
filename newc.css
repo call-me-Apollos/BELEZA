@@ -1,0 +1,30 @@
+body{
+background-color: black;
+
+}
+
+p{
+font-size:25px;
+border: ;
+border-radius: 40px;
+background-color: #FFA500;	
+padding: 10px 90px;
+padding-top: 1	cm;
+
+
+
+ }
+.front{
+color: blue;
+padding-top: 00px;
+cursor: pointer;
+
+}
+.img{
+display: flex;
+
+}
+#im{
+color: cyan;
+float: right;
+}
